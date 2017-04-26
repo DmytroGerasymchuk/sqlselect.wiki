@@ -9,4 +9,4 @@ A first, robust but relatively simple in ist capabilities, version of **sqlselec
 To design it properly and incapsulate the functionality inside small and simple containers, not the monilitic parser was designed, but multiple layers designed as libraries:
 
 * libtoken
-  * **line_buffer** reads a physical character stream char-by-char, in a buffered way, provides a level of abstraction and higher-level access functions for reading chars, unreading chars, skipping an number of characters and skipping to the end of current physical line
+  * **line_buffer** reads a physical character stream char-by-char, in a buffered way, provides a level of abstraction and higher-level access functions for reading chars, unreading chars, skipping a number of characters and skipping to the end of current physical line
