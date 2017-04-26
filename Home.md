@@ -10,3 +10,5 @@ To design it properly and incapsulate the functionality inside small and simple 
 
 * libtoken
   * **line_buffer** reads a physical character stream char-by-char, in a buffered way, provides a level of abstraction and higher-level access functions for reading chars, unreading chars, skipping a number of characters and skipping to the end of current physical line
+  * **token** is a clearly identified logical, high-level element of input stream; it may be of one part or contain many **token_part**s (like RBDMS-like identifiers SERVER.SCHEMA.TABLE etc.)
+  * **token_stream** is configured with correct separators, text/token part qualifiers, etc. through **token_stream_settings** and uses **line_buffer** to read input characters and return **token**s through >> operator and may "unread" tokens back into internal buffer using << operator
