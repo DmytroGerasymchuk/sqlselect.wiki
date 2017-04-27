@@ -21,3 +21,15 @@ This library adds an abstraction layer, which **converts discrete physical chars
 This library interprets a stream of tokens as a table with header and the same number of columns in each row.
 
 * **tabular_stream** is configured with correct separators, text/token part qualifiers, etc. through **tabular_stream_settings** and uses **token_stream**s to read first the header line and then line-for-line the body of the table; each line is represented as std::vector<**token**>
+
+# Test Cases
+
+A small program was implemented to check the Basic functionality of each library:
+
+* **test_libtoken**
+  * Dumps "semi-raw" chars read by **line_buffer** from an input file with an SQL statement
+  * Dumps tokens read by **token_stream** from a text file containing a real-world sample SQL Statement
+* **test_libtabular**
+  * Dumps header and rows read by **tabular_stream**
+    * from a CSV file with a header row located in the same file
+    * from a whitespace-separated file where header row is located in the separate file
